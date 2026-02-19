@@ -1,4 +1,4 @@
-# alexa-jukebox-skill
+# CrEasy
 作ったツクールMVのプラグインを置いていきます
 
 ## [Columns_Plural.js](https://github.com/asakayu/alexa-jukebox-skill/blob/master/Columns_Plural.js)
